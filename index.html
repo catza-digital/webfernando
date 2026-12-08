@@ -74,8 +74,28 @@
             background: #10b981;
         }
     </style>
+
+    <!-- Meta Pixel Code -->
+    <script>
+        !function(f,b,e,v,n,t,s)
+        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+        n.queue=[];t=b.createElement(e);t.async=!0;
+        t.src=v;s=b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t,s)}(window, document,'script',
+        'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', '2109168739718762');
+        fbq('track', 'PageView');
+    </script>
+    <!-- End Meta Pixel Code -->
 </head>
 <body class="bg-[#090d16] text-slate-100 font-sans antialiased selection:bg-emerald-500 selection:text-slate-950 min-h-screen flex flex-col justify-between overflow-x-hidden">
+    <!-- Meta Pixel Noscript -->
+    <noscript>
+        <img height="1" width="1" style="display:none"
+        src="https://www.facebook.com/tr?id=2109168739718762&ev=PageView&noscript=1"/>
+    </noscript>
 
     <!-- Header / Barra de Navegación -->
     <header class="sticky top-0 z-40 bg-[#090d16]/85 backdrop-blur-md border-b border-slate-800/80">
@@ -754,6 +774,11 @@
 
         // Función para enviar mensaje directo a WhatsApp
         function sendWhatsApp(serviceName) {
+            // Registrar evento de conversión en Meta Pixel
+            if (typeof fbq === 'function') {
+                fbq('track', 'Contact', { content_name: serviceName });
+            }
+
             let message = "";
             
             if (serviceName.includes('Skill Video PRO') || serviceName.includes('GOLD PRO')) {
