@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CATZA DIGITAL | Página de Ventas + Chatbot de Ventas con IA para WhatsApp</title>
+  <meta name="description" content="Lleva tu negocio al siguiente nivel con CATZA DIGITAL: Página de ventas profesional y Chatbot de ventas con IA para WhatsApp 24/7 en Santa Cruz de la Sierra, Bolivia." />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:title" content="CATZA DIGITAL — Promoción Navideña: Web + Chatbot IA" />
+  <meta property="og:description" content="Atrae más clientes y automatiza tus ventas por WhatsApp las 24 horas con página de ventas profesional + chatbot con IA." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://catzadigital.me/" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'Inter', 'sans-serif'],
+          },
+          colors: {
+            catza: {
+              navy: '#060B19',
+              surface: '#0D152A',
+              card: '#131F3D',
+              cyan: '#00D2FF',
+              blue: '#1E6BFF',
+              gold: '#FBBF24',
+              festive: '#DC2626',
+              whatsapp: '#25D366',
+              whatsappDark: '#1EBE5D'
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Tokens y reglas base para movimiento respetando accesibilidad */
+    :root {
+      --bg-primary: #060B19;
+      --bg-surface: #0D152A;
+      --accent-cyan: #00D2FF;
+      --accent-gold: #FBBF24;
+    }
+
+    body {
+      background-color: var(--bg-primary);
+      color: #F8FAFC;
+      overflow-x: hidden;
+    }
+
+    /* Fondo ambiental sutil inspirado en la identidad visual de CATZA DIGITAL */
+    .hero-mesh {
+      background-image:
+        radial-gradient(circle at 15% 20%, rgba(0, 210, 255, 0.14), transparent 40%),
+        radial-gradient(circle at 85% 15%, rgba(30, 107, 255, 0.18), transparent 45%),
+        radial-gradient(circle at 75% 80%, rgba(220, 38, 38, 0.10), transparent 40%);
+    }
+
+    /* Animaciones suaves con respeto a prefers-reduced-motion */
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-8px); }
+    }
+
+    @keyframes pulseGlow {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.45); }
+      50% { box-shadow: 0 0 0 12px rgba(37, 211, 102, 0); }
+    }
+
+    .animate-float {
+      animation: floatSlow 5s ease-in-out infinite;
+    }
+
+    .animate-wa-pulse {
+      animation: pulseGlow 2.6s infinite;
+    }
+
+    /* Revelado progresivo al hacer scroll */
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .animate-float,
+      .animate-wa-pulse {
+        animation: none !important;
+      }
+      .reveal {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+
+  <!-- Datos estructurados basados únicamente en información real proporcionada -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "CATZA DIGITAL",
+    "description": "Soluciones Inteligentes para Negocios Digitales: Página de ventas profesional y Chatbot de ventas con IA para WhatsApp.",
+    "url": "https://catzadigital.me/",
+    "telephone": "+59175069812",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Santa Cruz de la Sierra",
+      "addressCountry": "BO"
+    }
+  }
+  </script>
+</head>
+<body class="antialiased selection:bg-catza-cyan selection:text-catza-navy">
+
+  <!-- Barra de anuncio promocional superior -->
+  <div class="bg-gradient-to-r from-red-700 via-red-600 to-red-700 text-white text-center px-4 py-2.5 text-xs sm:text-sm font-semibold tracking-wide border-b border-red-400/30">
+    <span>🎄 PROMOCIÓN NAVIDEÑA ESPECIAL: Página de Ventas Profesional + Chatbot de Ventas con IA en un solo precio promocional</span>
+  </div>
+
+  <!-- Navegación principal -->
+  <header class="sticky top-0 z-40 bg-catza-navy/90 backdrop-blur-md border-b border-slate-800/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between gap-4">
+      <!-- Identidad de Marca -->
+      <a href="#inicio" class="flex items-center gap-3 focus:outline-none focus-visible:ring-2 focus-visible:ring-catza-cyan rounded-xl p-1" aria-label="CATZA DIGITAL Inicio">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-catza-cyan to-catza-blue flex items-center justify-center shadow-lg shadow-cyan-500/20 shrink-0">
+          <!-- Isotipo SVG geométrico inspirado en circuitos CATZA -->
+          <svg class="w-6 h-6 text-catza-navy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="12 2 21 7 21 17 12 22 3 17 3 7 12 2"></polygon>
+            <circle cx="12" cy="9" r="1.5" fill="currentColor"></circle>
+            <circle cx="9" cy="14" r="1.5" fill="currentColor"></circle>
+            <path d="M12 10.5v2l-2 1"></path>
+          </svg>
+        </div>
+        <div class="leading-tight">
+          <span class="font-display font-extrabold text-lg sm:text-xl tracking-tight text-white block">CATZA <span class="text-catza-cyan">DIGITAL</span></span>
+          <span class="text-[11px] text-slate-400 hidden sm:block">Soluciones Inteligentes para Negocios Digitales</span>
+        </div>
+      </a>
+
+      <!-- Enlaces de navegación escritorio -->
+      <nav aria-label="Navegación principal" class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-300">
+        <a href="#demostracion" class="hover:text-catza-cyan transition-colors py-2 focus:outline-none focus-visible:ring-2 focus-visible:ring-catza-cyan rounded">Cómo funciona</a>
+        <a href="#beneficios" class="hover:text-catza-cyan transition-colors py-2 focus:outline-none focus-visible:ring-2 focus-visible:ring-catza-cyan rounded">Beneficios</a>
+        <a href="#paquete-navidad" class="hover:text-catza-cyan transition-colors py-2 focus:outline-none focus-visible:ring-2 focus-visible:ring-catza-cyan rounded">Paquete Promocional</a>
+        <a href="#faq" class="hover:text-catza-cyan transition-colors py-2 focus:outline-none focus-visible:ring-2 focus-visible:ring-catza-cyan rounded">Preguntas</a>
+      </nav>
+
+      <!-- CTA Header -->
+      <a
+        href="https://wa.me/59175069812?text=Hola%20CATZA%20DIGITAL%2C%20quiero%20informaci%C3%B3n%20sobre%20la%20Promoci%C3%B3n%20Navide%C3%B1a%20de%20P%C3%A1gina%20de%20Ventas%20%2B%20Chatbot%20con%20IA."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="inline-flex items-center justify-center gap-2 bg-catza-whatsapp hover:bg-catza-whatsappDark text-slate-950 font-bold text-xs sm:text-sm px-4 py-2.5 sm:px-5 sm:py-3 rounded-xl transition-all shadow-lg shadow-emerald-500/20 min-h-[44px] focus:outline-none focus-visible:ring-2 focus-visible:ring-white"
+      >
+        <svg class="w-4 h-4 sm:w-5 sm:h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.459 3.475 1.331 4.988L2 22l5.188-1.361a9.932 9.932 0 0 0 4.843 1.258h.004c5.515 0 9.968-4.453 9.968-9.969 0-2.663-1.037-5.167-2.92-7.05A9.904 9.904 0 0 0 12.031 2zm5.822 14.273c-.246.693-1.434 1.326-1.994 1.41-.513.077-1.162.109-1.875-.118-.433-.138-.988-.322-1.701-.63-2.992-1.292-4.946-4.305-5.095-4.504-.149-.199-1.216-1.618-1.216-3.086 0-1.468.769-2.189 1.042-2.487.273-.298.596-.373.795-.373.199 0 .398.002.572.01.183.009.429-.07.671.512.248.596.844 2.062.918 2.211.075.149.124.323.025.522-.099.199-.149.323-.298.497-.149.174-.313.389-.447.522-.149.149-.304.31-.131.608.174.298.772 1.274 1.658 2.064 1.139 1.016 2.099 1.331 2.397 1.48.298.149.472.124.646-.075.174-.199.745-.87.944-1.168.199-.298.398-.248.671-.149.273.099 1.739.82 2.037.969.298.149.497.224.571.348.075.124.075.72-.171 1.413z"/>
+        </svg>
+        <span>WhatsApp</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <!-- =====================================================================
+         1. TÍTULO PERSUASIVO / ENCABEZADO DE VENTAS + PRIMER CTA WHATSAPP
+         ===================================================================== -->
+    <section class="hero-mesh relative pt-10 pb-16 sm:pt-16 sm:pb-24 border-b border-slate-800/70">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          
+          <!-- Columna Izquierda: Propuesta de Valor y CTA Principal -->
+          <div class="lg:col-span-7 text-left space-y-6">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-catza-card border border-catza-cyan/30 text-catza-cyan text-xs sm:text-sm font-semibold">
+              <span class="w-2 h-2 rounded-full bg-catza-gold"></span>
+              <span>Santa Cruz de la Sierra – Bolivia • Paquete Todo en Uno</span>
+            </div>
+
+            <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-[3.25rem] leading-[1.12] tracking-tight text-white">
+              Esta Navidad, lleva tu negocio al <span class="text-transparent bg-clip-text bg-gradient-to-r from-catza-cyan via-sky-300 to-catza-gold">siguiente nivel</span> y vende sin responder cada mensaje manualmente
+            </h1>
+
+            <p class="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl">
+              Con <strong class="text-white">CATZA DIGITAL</strong> obtienes una <strong class="text-catza-cyan">Página de Ventas Profesional</strong> para presentar tus productos y servicios, conectada a un <strong class="text-catza-cyan">Chatbot de Ventas con IA para WhatsApp</strong> que atiende consultas automáticamente las 24 horas.
+            </p>
+
+            <!-- Primer Call To Action (CTA) hacia WhatsApp -->
+            <div class="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+              <a
+                href="https://wa.me/59175069812?text=Hola%20CATZA%20DIGITAL%2C%20quiero%20aprovechar%20la%20Promoci%C3%B3n%20Navide%C3%B1a%20de%20P%C3%A1gina%20de%20Ventas%20%2B%20Chatbot%20con%20IA."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="animate-wa-pulse inline-flex items-center justify-center gap-3 bg-catza-whatsapp hover:bg-catza-whatsappDark text-slate-950 font-extrabold text-base sm:text-lg px-7 py-4 rounded-2xl transition-all shadow-xl shadow-emerald-500/25 min-h-[54px] focus:outline-none focus-visible:ring-2 focus-visible:ring-white"
+              >
+                <svg class="w-6 h-6 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.459 3.475 1.331 4.988L2 22l5.188-1.361a9.932 9.932 0 0 0 4.843 1.258h.004c5.515 0 9.968-4.453 9.968-9.969 0-2.663-1.037-5.167-2.92-7.05A9.904 9.904 0 0 0 12.031 2zm5.822 14.273c-.246.693-1.434 1.326-1.994 1.41-.513.077-1.162.109-1.875-.118-.433-.138-.988-.322-1.701-.63-2.992-1.292-4.946-4.305-5.095-4.504-.149-.199-1.216-1.618-1.216-3.086 0-1.468.769-2.189 1.042-2.487.273-.298.596-.373.795-.373.199 0 .398.002.572.01.183.009.429-.07.671.512.248.596.844 2.062.918 2.211.075.149.124.323.025.522-.099.199-.149.323-.298.497-.149.174-.313.389-.447.522-.149.149-.304.31-.131.608.174.298.772 1.274 1.658 2.064 1.139 1.016 2.099 1.331 2.397 1.48.298.149.472.124.646-.075.174-.199.745-.87.944-1.168.199-.298.398-.248.671-.149.273.099 1.739.82 2.037.969.298.149.497.224.571.348.075.124.075.72-.171 1.413z"/>
+                </svg>
+                <span>Solicitar información por WhatsApp</span>
+              </a>
+
+              <a
+                href="#demostracion"
+                class="inline-flex items-center justify-center gap-2 bg-catza-card hover:bg-slate-800 text-slate-200 font-semibold text-sm sm:text-base px-6 py-4 rounded-2xl border border-slate-700 transition-colors min-h-[54px] focus:outline-none focus-visible:ring-2 focus-visible:ring-catza-cyan"
+              >
+                <span>Ver cómo funciona</span>
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 5v14M19 12l-7 7-7-7"></path>
+                </svg>
+              </a>
+            </div>
+
+            <!-- Indicadores clave verificables de la oferta -->
+            <div class="pt-3 grid grid-cols-2 sm:grid-cols-3 gap-3 text-xs sm:text-sm text-slate-300">
+              <div class="flex items-center gap-2 bg-catza-surface/80 border border-slate-800 rounded-xl px-3 py-2.5">
+                <span class="text-catza-cyan font-bold">✓</span>
+                <span>Página de ventas moderna</span>
+              </div>
+              <div class="flex items-center gap-2 bg-catza-surface/80 border border-slate-800 rounded-xl px-3 py-2.5">
+                <span class="text-catza-cyan font-bold">✓</span>
+                <span>Chatbot IA WhatsApp 24h</span>
+              </div>
+              <div class="col-span-2 sm:col-span-1 flex items-center gap-2 bg-red-950/40 border border-red-500/30 rounded-xl px-3 py-2.5 text-amber-300 font-medium">
+                <span>🎁</span>
+                <span>2 servicios en 1 precio</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Columna Derecha: Mockup Visual de Conversión (Web + Asistente IA WhatsApp) -->
+          <div class="lg:col-span-5">
+            <div class="animate-float relative mx-auto max-w-md">
+              <!-- Resplandor detrás del mockup -->
+              <div class="absolute -inset-2 bg-gradient-to-tr from-catza-cyan/25 via-catza-blue/20 to-catza-gold/20 rounded-3xl blur-xl" aria-hidden="true"></div>
+
+              <div class="relative bg-catza-surface border border-slate-700/80 rounded-3xl p-5 sm:p-6 shadow-2xl">
+                <!-- Barra superior simulando navegador -->
+                <div class="flex items-center justify-between pb-4 mb-4 border-b border-slate-800">
+                  <div class="flex items-center gap-1.5" aria-hidden="true">
+                    <span class="w-2.5 h-2.5 rounded-full bg-red-500/80"></span>
+                    <span class="w-2.5 h-2.5 rounded-full bg-amber-400/80"></span>
+                    <span class="w-2.5 h-2.5 rounded-full bg-emerald-500/80"></span>
+                  </div>
+                  <span class="text-[11px] font-medium text-slate-400 bg-catza-navy px-3 py-1 rounded-full border border-slate-800">
+                    Tu Página + Asistente IA 24/7
+                  </span>
+                </div>
+
+                <!-- Vista previa ilustrativa del ecosistema -->
+                <div class="space-y-4">
+                  <!-- Bloque Página de Ventas -->
+                  <div class="bg-catza-card/90 border border-catza-cyan/25 rounded-2xl p-4">
+                    <div class="flex items-center justify-between mb-2">
+                      <span class="text-xs font-bold uppercase tracking-wider text-catza-cyan">1. Tu Página de Ventas</span>
+                      <span class="text-[11px] px-2 py-0.5 rounded bg-cyan-500/10 text-cyan-300 border border-cyan-500/20">Activa</span>
+                    </div>
+                    <p class="text-sm text-slate-200 font-medium">Presenta tus productos y servicios con diseño profesional listo para convertir visitas.</p>
+                  </div>
+
+                  <!-- Flecha conectora -->
+                  <div class="flex justify-center" aria-hidden="true">
+                    <div class="w-8 h-8 rounded-full bg-catza-navy border border-slate-700 flex items-center justify-center text-catza-gold text-sm font-bold">
+                      ↓
+                    </div>
+                  </div>
+
+                  <!-- Bloque Chatbot IA WhatsApp -->
+                  <div class="bg-[#0B1F1A] border border-emerald-500/30 rounded-2xl p-4 space-y-3">
+                    <div class="flex items-center justify-between">
+                      <div class="flex items-center gap-2">
+                        <span class="w-7 h-7 rounded-full bg-catza-whatsapp text-slate-950 flex items-center justify-center text-xs font-extrabold">IA</span>
+                        <div>
+                          <p class="text-xs font-bold text-white">Asistente de Ventas IA</p>
+                          <p class="text-[11px] text-emerald-400">Atención automática 24 horas</p>
+                        </div>
+                      </div>
+                      <span class="text-[11px] text-slate-400">WhatsApp</span>
+                    </div>
+
+                    <!-- Burbujas ilustrativas del flujo -->
+                    <div class="space-y-2 text-xs">
+                      <div class="bg-slate-800/90 text-slate-200 p-2.5 rounded-xl rounded-tl-none max-w-[85%]">
+                        ¡Hola! 👋 ¿Cómo podemos ayudarte hoy?
+                      </div>
+                      <div class="bg-emerald-600/30 border border-emerald-500/30 text-emerald-100 p-2.5 rounded-xl rounded-tr-none ml-auto max-w-[80%] text-right">
+                        Quiero ver el catálogo y precios
+                      </div>
+                      <div class="bg-slate-800/90 text-slate-200 p-2.5 rounded-xl rounded-tl-none max-w-[90%]">
+                        Con gusto. Aquí tienes nuestras opciones disponibles y promociones vigentes...
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Etiqueta inferior del paquete -->
+                <div class="mt-4 pt-3 border-t border-slate-800 flex items-center justify-between text-xs">
+                  <span class="text-slate-400">Paquete Navideño</span>
+                  <span class="font-bold text-catza-gold">Web + Chatbot en 1 solo precio</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         2. MULTIMEDIA / VIDEO PERSUASIVO (Espacio preparado sin enlaces falsos)
+         ===================================================================== -->
+    <section id="demostracion" class="py-16 sm:py-20 bg-catza-surface/60 border-b border-slate-800/70">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 reveal">
+        <div class="text-center max-w-2xl mx-auto mb-10 space-y-3">
+          <span class="text-xs font-bold uppercase tracking-widest text-catza-cyan">Demostración del Sistema</span>
+          <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-white">
+            Mira cómo tu página web y tu chatbot trabajan juntos por tu negocio
+          </h2>
+          <p class="text-sm sm:text-base text-slate-300">
+            Mientras tu página presenta tu oferta de forma profesional, tu asistente con IA responde consultas en WhatsApp al instante, día y noche.
+          </p>
+        </div>
+
+        <!-- Contenedor Multimedia Responsive preparado para video de demostración -->
+        <div class="relative rounded-3xl overflow-hidden bg-gradient-to-br from-catza-card via-catza-navy to-catza-surface border border-slate-700/80 shadow-2xl">
+          <div class="aspect-video w-full flex flex-col items-center justify-center p-6 sm:p-12 text-center relative">
+            <!-- Patrón sutil de fondo -->
+            <div class="absolute inset-0 opacity-20 pointer-events-none" style="background-image: radial-gradient(#00D2FF 1px, transparent 1px); background-size: 24px 24px;" aria-hidden="true"></div>
+
+            <div class="relative z-10 max-w-xl space-y-5">
+              <div class="w-16 h-16 sm:w-20 sm:h-20 mx-auto rounded-2xl bg-catza-cyan/15 border border-catza-cyan/40 flex items-center justify-center text-catza-cyan shadow-lg shadow-cyan-500/10">
+                <svg class="w-8 h-8 sm:w-10 sm:h-10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                  <line x1="8" y1="21" x2="16" y2="21"></line>
+                  <line x1="12" y1="17" x2="12" y2="21"></line>
+                </svg>
+              </div>
+
+              <div class="space-y-2">
+                <span class="inline-block px-3 py-1 rounded-full bg-slate-800 text-slate-300 text-xs font-medium border border-slate-700">
+                  Demostración Personalizada en Vivo
+                </span>
+                <h3 class="font-display font-bold text-xl sm:text-2xl text-white">
+                  ¿Quieres ver una demostración aplicada a tu rubro?
+                </h3>
+                <p class="text-sm sm:text-base text-slate-300">
+                  Escríbenos por WhatsApp y te mostramos cómo funcionaría tu página de ventas junto con tu chatbot con IA respondiendo a tus clientes.
+                </p>
+              </div>
+
+              <div class="pt-1">
+                <a
+                  href="https://wa.me/59175069812?text=Hola%20CATZA%20DIGITAL%2C%20me%20gustar%C3%ADa%20ver%20una%20demostraci%C3%B3n%20de%20la%20P%C3%A1gina%20de%20Ventas%20%2B%20Chatbot%20con%20IA%20para%20mi%20negocio."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center justify-center gap-2.5 bg-catza-cyan hover:bg-sky-300 text-catza-navy font-extrabold text-sm sm:text-base px-6 py-3.5 rounded-xl transition-all shadow-lg shadow-cyan-500/20 min-h-[48px] focus:outline-none focus-visible:ring-2 focus-visible:ring-white"
+                >
+                  <span>Pedir demostración por WhatsApp</span>
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14M12 5l7 7-7 7"></path>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         3. BENEFICIOS DEL PRODUCTO O SERVICIO
+         ===================================================================== -->
+    <section id="beneficios" class="py-16 sm:py-24 border-b border-slate-800/70">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 reveal">
+        <div class="text-center max-w-2xl mx-auto mb-12 sm:mb-16 space-y-3">
+          <span class="text-xs font-bold uppercase tracking-widest text-catza-gold">Beneficios para tu Negocio</span>
+          <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-white">
+            Todo lo que necesitas para modernizar tu atención y convertir más consultas
+          </h2>
+          <p class="text-sm sm:text-base text-slate-300">
+            Deja de perder oportunidades por demoras al responder y dale a tu marca una presencia digital profesional.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+          <!-- Beneficio 1 -->
+          <article class="bg-catza-surface border border-slate-800 hover:border-catza-cyan/40 rounded-3xl p-6 sm:p-8 transition-colors">
+            <div class="w-12 h-12 rounded-2xl bg-catza-cyan/15 border border-catza-cyan/30 flex items-center justify-center text-catza-cyan mb-5">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="9" cy="21" r="1"></circle>
+                <circle cx="20" cy="21" r="1"></circle>
+                <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+              </svg>
+            </div>
+            <h3 class="font-display font-bold text-xl text-white mb-2.5">
+              Página de ventas para promocionar tus productos y servicios
+            </h3>
+            <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+              Muestra lo que ofreces con una presentación moderna, clara y atractiva diseñada para que tus visitantes entiendan tu propuesta y te contacten fácilmente.
+            </p>
+          </article>
+
+          <!-- Beneficio 2 -->
+          <article class="bg-catza-surface border border-slate-800 hover:border-catza-cyan/40 rounded-3xl p-6 sm:p-8 transition-colors">
+            <div class="w-12 h-12 rounded-2xl bg-catza-blue/20 border border-catza-blue/40 flex items-center justify-center text-sky-300 mb-5">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="11" width="18" height="10" rx="2"></rect>
+                <circle cx="12" cy="5" r="2"></circle>
+                <path d="M12 7v4"></path>
+                <line x1="8" y1="16" x2="8" y2="16"></line>
+                <line x1="16" y1="16" x2="16" y2="16"></line>
+              </svg>
+            </div>
+            <h3 class="font-display font-bold text-xl text-white mb-2.5">
+              Chatbot con IA para responder consultas automáticamente
+            </h3>
+            <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+              Automatiza las respuestas frecuentes en tu WhatsApp para que no tengas que contestar manualmente cada mensaje repetitivo uno por uno.
+            </p>
+          </article>
+
+          <!-- Beneficio 3 -->
+          <article class="bg-catza-surface border border-slate-800 hover:border-catza-cyan/40 rounded-3xl p-6 sm:p-8 transition-colors">
+            <div class="w-12 h-12 rounded-2xl bg-emerald-500/15 border border-emerald-500/30 flex items-center justify-center text-emerald-400 mb-5">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+            </div>
+            <h3 class="font-display font-bold text-xl text-white mb-2.5">
+              Atención a clientes las 24 horas
+            </h3>
+            <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+              Tu negocio sigue atendiendo incluso fuera de horario laboral, fines de semana o días festivos, brindando información inmediata cuando el cliente tiene interés.
+            </p>
+          </article>
+
+          <!-- Beneficio 4 -->
+          <article class="bg-catza-surface border border-slate-800 hover:border-catza-cyan/40 rounded-3xl p-6 sm:p-8 transition-colors">
+            <div class="w-12 h-12 rounded-2xl bg-amber-500/15 border border-amber-500/30 flex items-center justify-center text-catza-gold mb-5">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline>
+                <polyline points="17 6 23 6 23 12"></polyline>
+              </svg>
+            </div>
+            <h3 class="font-display font-bold text-xl text-white mb-2.5">
+              Más oportunidades para convertir consultas en ventas
+            </h3>
+            <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+              Combina una vitrina digital persuasiva con atención instantánea en WhatsApp para guiar a cada interesado desde su primera pregunta hasta el cierre.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         4. OFERTA COMBINADA & BLOQUE DE CONFIANZA VERIFICABLE (Sin testimonios ficticios)
+         ===================================================================== -->
+    <section id="paquete-navidad" class="py-16 sm:py-24 bg-catza-surface/70 border-b border-slate-800/70">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 reveal">
+        <!-- Tarjeta de Oferta Promocional -->
+        <div class="relative rounded-3xl p-6 sm:p-10 lg:p-12 bg-gradient-to-br from-catza-card via-catza-navy to-catza-card border border-catza-gold/40 shadow-2xl overflow-hidden">
+          <div class="absolute top-0 right-0 bg-red-600 text-white text-xs font-extrabold uppercase tracking-wider px-4 py-1.5 rounded-bl-2xl">
+            🎁 Promoción Navideña Especial
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center pt-4 lg:pt-0">
+            <div class="lg:col-span-7 space-y-5">
+              <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-white leading-tight">
+                Obtén ambos servicios en <span class="text-catza-gold">un solo precio promocional</span>
+              </h2>
+              <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                Unimos los dos pilares que tu negocio necesita para vender en digital sin complicarte con herramientas dispersas:
+              </p>
+
+              <ul class="space-y-3 text-sm sm:text-base text-slate-200">
+                <li class="flex items-start gap-3">
+                  <span class="w-6 h-6 rounded-full bg-catza-cyan/20 text-catza-cyan flex items-center justify-center shrink-0 mt-0.5 font-bold">1</span>
+                  <span><strong class="text-white">Página de Ventas Profesional:</strong> diseñada para destacar tus productos o servicios y dirigir tráfico calificado a tu WhatsApp.</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="w-6 h-6 rounded-full bg-catza-cyan/20 text-catza-cyan flex items-center justify-center shrink-0 mt-0.5 font-bold">2</span>
+                  <span><strong class="text-white">Chatbot de Ventas con IA para WhatsApp:</strong> configurado para responder consultas automáticamente las 24 horas.</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="lg:col-span-5 bg-catza-navy/90 border border-slate-700/80 rounded-2xl p-6 text-center space-y-4">
+              <p class="text-xs font-bold uppercase tracking-widest text-catza-cyan">Paquete Navideño CATZA DIGITAL</p>
+              <p class="font-display font-extrabold text-2xl sm:text-3xl text-white">
+                Web + Chatbot IA
+              </p>
+              <p class="text-xs sm:text-sm text-slate-300">
+                Consulta hoy por WhatsApp para conocer el precio promocional vigente y los detalles de implementación para tu negocio.
+              </p>
+              <a
+                href="https://wa.me/59175069812?text=Hola%20CATZA%20DIGITAL%2C%20quiero%20conocer%20el%20precio%20promocional%20navide%C3%B1o%20del%20paquete%20P%C3%A1gina%20de%20Ventas%20%2B%20Chatbot%20con%20IA."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="w-full inline-flex items-center justify-center gap-2 bg-catza-whatsapp hover:bg-catza-whatsappDark text-slate-950 font-extrabold text-sm sm:text-base px-5 py-4 rounded-xl transition-all shadow-lg shadow-emerald-500/20 min-h-[50px] focus:outline-none focus-visible:ring-2 focus-visible:ring-white"
+              >
+                <span>Consultar precio promocional</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Información Verificable de Respaldo y Contacto Directo -->
+        <div class="mt-10 grid grid-cols-1 sm:grid-cols-3 gap-4 text-sm">
+          <div class="bg-catza-navy border border-slate-800 rounded-2xl p-5 flex items-center gap-4">
+            <div class="w-10 h-10 rounded-xl bg-catza-card flex items-center justify-center text-catza-cyan shrink-0">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+            </div>
+            <div>
+              <p class="text-xs text-slate-400">Ubicación</p>
+              <p class="font-semibold text-white">Santa Cruz de la Sierra – Bolivia</p>
+            </div>
+          </div>
+
+          <div class="bg-catza-navy border border-slate-800 rounded-2xl p-5 flex items-center gap-4">
+            <div class="w-10 h-10 rounded-xl bg-catza-card flex items-center justify-center text-catza-cyan shrink-0">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="2" y1="12" x2="22" y2="12"></line>
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+              </svg>
+            </div>
+            <div>
+              <p class="text-xs text-slate-400">Sitio Oficial</p>
+              <a href="https://catzadigital.me/" target="_blank" rel="noopener noreferrer" class="font-semibold text-catza-cyan hover:underline">
+                catzadigital.me
+              </a>
+            </div>
+          </div>
+
+          <div class="bg-catza-navy border border-slate-800 rounded-2xl p-5 flex items-center gap-4">
+            <div class="w-10 h-10 rounded-xl bg-catza-card flex items-center justify-center text-catza-whatsapp shrink-0">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+            </div>
+            <div>
+              <p class="text-xs text-slate-400">WhatsApp Directo</p>
+              <a href="https://wa.me/59175069812" target="_blank" rel="noopener noreferrer" class="font-semibold text-white hover:text-catza-whatsapp">
+                +591 75069812
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         5. PREGUNTAS FRECUENTES (FAQ)
+         ===================================================================== -->
+    <section id="faq" class="py-16 sm:py-20 border-b border-slate-800/70">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 reveal">
+        <div class="text-center mb-10 space-y-2">
+          <span class="text-xs font-bold uppercase tracking-widest text-catza-cyan">Resuelve tus dudas</span>
+          <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-white">
+            Preguntas frecuentes sobre el paquete
+          </h2>
+        </div>
+
+        <div class="space-y-4">
+          <details class="group bg-catza-surface border border-slate-800 rounded-2xl p-5 open:border-catza-cyan/40 transition-colors">
+            <summary class="flex items-center justify-between gap-4 font-display font-bold text-base sm:text-lg text-white cursor-pointer list-none">
+              <span>¿Qué incluye exactamente la Promoción Navideña?</span>
+              <span class="text-catza-cyan text-xl transition-transform group-open:rotate-45" aria-hidden="true">+</span>
+            </summary>
+            <p class="mt-3 text-sm sm:text-base text-slate-300 leading-relaxed">
+              Incluye dos soluciones integradas en un solo precio promocional: una <strong class="text-white">Página de Ventas Profesional</strong> para promocionar tus productos y servicios, más un <strong class="text-white">Chatbot de Ventas con IA para WhatsApp</strong> que responde consultas automáticamente las 24 horas.
+            </p>
+          </details>
+
+          <details class="group bg-catza-surface border border-slate-800 rounded-2xl p-5 open:border-catza-cyan/40 transition-colors">
+            <summary class="flex items-center justify-between gap-4 font-display font-bold text-base sm:text-lg text-white cursor-pointer list-none">
+              <span>¿Cómo ayuda el Chatbot con IA a mi atención por WhatsApp?</span>
+              <span class="text-catza-cyan text-xl transition-transform group-open:rotate-45" aria-hidden="true">+</span>
+            </summary>
+            <p class="mt-3 text-sm sm:text-base text-slate-300 leading-relaxed">
+              Permite atender a tus clientes de forma automática las 24 horas del día, respondiendo consultas sin que tengas que contestar manualmente cada mensaje, evitando demoras y aumentando las oportunidades de convertir interesados en ventas.
+            </p>
+          </details>
+
+          <details class="group bg-catza-surface border border-slate-800 rounded-2xl p-5 open:border-catza-cyan/40 transition-colors">
+            <summary class="flex items-center justify-between gap-4 font-display font-bold text-base sm:text-lg text-white cursor-pointer list-none">
+              <span>¿Cómo solicito información o inicio mi proyecto?</span>
+              <span class="text-catza-cyan text-xl transition-transform group-open:rotate-45" aria-hidden="true">+</span>
+            </summary>
+            <p class="mt-3 text-sm sm:text-base text-slate-300 leading-relaxed">
+              Haz clic en cualquiera de los botones de WhatsApp en esta página para escribir directamente al <strong class="text-white">+591 75069812</strong>. Te asesoramos según los productos o servicios que ofrece tu negocio.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         6. CTA FINAL HACIA WHATSAPP
+         ===================================================================== -->
+    <section class="py-16 sm:py-24 relative overflow-hidden">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 text-center reveal">
+        <div class="bg-gradient-to-b from-catza-card to-catza-surface border border-catza-cyan/30 rounded-3xl p-8 sm:p-14 shadow-2xl space-y-6">
+          <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-red-600/20 border border-red-500/40 text-amber-300 text-xs sm:text-sm font-bold">
+            🎄 Es momento de modernizar tu negocio
+          </span>
+
+          <h2 class="font-display font-extrabold text-2xl sm:text-4xl lg:text-5xl text-white leading-tight">
+            Aprovecha las oportunidades del mundo digital esta Navidad
+          </h2>
+
+          <p class="text-base sm:text-lg text-slate-300 max-w-2xl mx-auto">
+            Escríbenos hoy por WhatsApp y solicita información sobre el paquete de <strong class="text-white">Página de Ventas Profesional + Chatbot de Ventas con IA</strong>.
+          </p>
+
+          <div class="pt-2 flex flex-col sm:flex-row items-center justify-center gap-4">
+            <a
+              href="https://wa.me/59175069812?text=Hola%20CATZA%20DIGITAL%2C%20solicito%20informaci%C3%B3n%20sobre%20la%20Promoci%C3%B3n%20Navide%C3%B1a%20de%20P%C3%A1gina%20de%20Ventas%20%2B%20Chatbot%20de%20Ventas%20con%20IA."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-catza-whatsapp hover:bg-catza-whatsappDark text-slate-950 font-extrabold text-base sm:text-lg px-8 py-4 rounded-2xl transition-all shadow-xl shadow-emerald-500/25 min-h-[56px] focus:outline-none focus-visible:ring-2 focus-visible:ring-white"
+            >
+              <svg class="w-6 h-6 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.459 3.475 1.331 4.988L2 22l5.188-1.361a9.932 9.932 0 0 0 4.843 1.258h.004c5.515 0 9.968-4.453 9.968-9.969 0-2.663-1.037-5.167-2.92-7.05A9.904 9.904 0 0 0 12.031 2zm5.822 14.273c-.246.693-1.434 1.326-1.994 1.41-.513.077-1.162.109-1.875-.118-.433-.138-.988-.322-1.701-.63-2.992-1.292-4.946-4.305-5.095-4.504-.149-.199-1.216-1.618-1.216-3.086 0-1.468.769-2.189 1.042-2.487.273-.298.596-.373.795-.373.199 0 .398.002.572.01.183.009.429-.07.671.512.248.596.844 2.062.918 2.211.075.149.124.323.025.522-.099.199-.149.323-.298.497-.149.174-.313.389-.447.522-.149.149-.304.31-.131.608.174.298.772 1.274 1.658 2.064 1.139 1.016 2.099 1.331 2.397 1.48.298.149.472.124.646-.075.174-.199.745-.87.944-1.168.199-.298.398-.248.671-.149.273.099 1.739.82 2.037.969.298.149.497.224.571.348.075.124.075.72-.171 1.413z"/>
+              </svg>
+              <span>Solicitar información hoy</span>
+            </a>
+          </div>
+
+          <p class="text-xs sm:text-sm text-slate-400">
+            Atención directa por WhatsApp: <strong class="text-slate-200">+591 75069812</strong> • <a href="https://catzadigital.me/" target="_blank" rel="noopener noreferrer" class="text-catza-cyan hover:underline">catzadigital.me</a>
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie de página -->
+  <footer class="bg-catza-navy border-t border-slate-800/80 py-10 pb-24 sm:pb-12 text-slate-400 text-sm">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+      <div>
+        <p class="font-display font-bold text-white text-base">CATZA DIGITAL</p>
+        <p class="text-xs text-slate-400 mt-0.5">Soluciones Inteligentes para Negocios Digitales • Santa Cruz de la Sierra – Bolivia</p>
+      </div>
+      <div class="flex flex-wrap items-center justify-center gap-4 text-xs sm:text-sm">
+        <a href="https://catzadigital.me/" target="_blank" rel="noopener noreferrer" class="hover:text-catza-cyan transition-colors">catzadigital.me</a>
+        <span aria-hidden="true">•</span>
+        <a href="https://wa.me/59175069812" target="_blank" rel="noopener noreferrer" class="hover:text-catza-whatsapp transition-colors">WhatsApp: 75069812</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botón flotante discreto de WhatsApp -->
+  <a
+    href="https://wa.me/59175069812?text=Hola%20CATZA%20DIGITAL%2C%20quiero%20informaci%C3%B3n%20sobre%20la%20Promoci%C3%B3n%20Navide%C3%B1a."
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Contactar a CATZA DIGITAL por WhatsApp"
+    class="fixed bottom-5 right-5 z-50 inline-flex items-center gap-2.5 bg-catza-whatsapp hover:bg-catza-whatsappDark text-slate-950 font-extrabold text-sm px-4 py-3.5 rounded-full shadow-2xl shadow-emerald-950/60 transition-transform hover:scale-105 min-h-[52px] focus:outline-none focus-visible:ring-2 focus-visible:ring-white"
+  >
+    <svg class="w-6 h-6 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.459 3.475 1.331 4.988L2 22l5.188-1.361a9.932 9.932 0 0 0 4.843 1.258h.004c5.515 0 9.968-4.453 9.968-9.969 0-2.663-1.037-5.167-2.92-7.05A9.904 9.904 0 0 0 12.031 2zm5.822 14.273c-.246.693-1.434 1.326-1.994 1.41-.513.077-1.162.109-1.875-.118-.433-.138-.988-.322-1.701-.63-2.992-1.292-4.946-4.305-5.095-4.504-.149-.199-1.216-1.618-1.216-3.086 0-1.468.769-2.189 1.042-2.487.273-.298.596-.373.795-.373.199 0 .398.002.572.01.183.009.429-.07.671.512.248.596.844 2.062.918 2.211.075.149.124.323.025.522-.099.199-.149.323-.298.497-.149.174-.313.389-.447.522-.149.149-.304.31-.131.608.174.298.772 1.274 1.658 2.064 1.139 1.016 2.099 1.331 2.397 1.48.298.149.472.124.646-.075.174-.199.745-.87.944-1.168.199-.298.398-.248.671-.149.273.099 1.739.82 2.037.969.298.149.497.224.571.348.075.124.075.72-.171 1.413z"/>
+    </svg>
+    <span class="hidden sm:inline">Escríbenos</span>
+  </a>
+
+  <!-- Script ligero para revelación progresiva al hacer scroll -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const revealElements = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver((entries, obs) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              obs.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+
+        revealElements.forEach((el) => observer.observe(el));
+      } else {
+        revealElements.forEach((el) => el.classList.add('is-visible'));
+      }
+    });
+  </script>
+</body>
+</html>
